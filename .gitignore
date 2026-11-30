@@ -1,0 +1,16 @@
+# Ambiente virtual e caches do Python
+.venv/
+__pycache__/
+*.pyc
+
+# Dados do sistema: ordens de serviço e configurações (contêm informações de clientes)
+dados_sgat.json
+dados_sgat.json.tmp
+dados_sgat_corrompido.json
+
+# Segurança: arquivo com o salt e o hash da senha do administrador
+acesso_sgat.json
+acesso_sgat.json.tmp
+
+# Arquivos exportados (cópias de segurança e transferências)
+*.sgat
